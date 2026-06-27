@@ -1,0 +1,364 @@
+{
+  "schema": "roboreactor.output.manifest",
+  "version": "1.0.0",
+  "outputs": [
+    {
+      "category": "mechanical",
+      "items": [
+        {
+          "type": "cad_assembly",
+          "name": "CAD Assembly",
+          "generator": "mechanical.cad.assembly",
+          "formats": ["step", "stl"]
+        },
+        {
+          "type": "cad_part",
+          "name": "CAD Part",
+          "generator": "mechanical.cad.part",
+          "formats": ["step", "stl"]
+        },
+        {
+          "type": "assembly_instruction",
+          "name": "Assembly Instruction",
+          "generator": "mechanical.documentation.assembly",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "exploded_view",
+          "name": "Exploded View",
+          "generator": "mechanical.exploded",
+          "formats": ["pdf", "png"]
+        },
+        {
+          "type": "manufacturing_drawing",
+          "name": "Manufacturing Drawing",
+          "generator": "mechanical.drawing",
+          "formats": ["pdf", "dxf"]
+        },
+        {
+          "type": "bill_of_material",
+          "name": "Bill Of Material",
+          "generator": "mechanical.bom",
+          "formats": ["json", "xlsx"]
+        },
+        {
+          "type": "mass_properties",
+          "name": "Mass Properties",
+          "generator": "mechanical.mass",
+          "formats": ["json"]
+        },
+        {
+          "type": "tolerance_report",
+          "name": "Tolerance Report",
+          "generator": "mechanical.tolerance",
+          "formats": ["pdf"]
+        }
+      ]
+    },
+    {
+      "category": "electrical",
+      "items": [
+        {
+          "type": "wiring_diagram",
+          "generator": "electrical.wiring",
+          "formats": ["pdf", "svg"]
+        },
+        {
+          "type": "connector_pinout",
+          "generator": "electrical.pinout",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "terminal_layout",
+          "generator": "electrical.terminal",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "cable_routing",
+          "generator": "electrical.routing",
+          "formats": ["json", "pdf"]
+        },
+        {
+          "type": "wire_list",
+          "generator": "electrical.wirelist",
+          "formats": ["xlsx"]
+        },
+        {
+          "type": "power_distribution",
+          "generator": "electrical.power",
+          "formats": ["svg", "pdf"]
+        },
+        {
+          "type": "communication_topology",
+          "generator": "electrical.network",
+          "formats": ["json", "svg"]
+        },
+        {
+          "type": "electrical_bom",
+          "generator": "electrical.bom",
+          "formats": ["xlsx"]
+        }
+      ]
+    },
+    {
+      "category": "software",
+      "items": [
+        {
+          "type": "arduino_code",
+          "generator": "software.arduino",
+          "formats": ["ino"]
+        },
+        {
+          "type": "esp32_code",
+          "generator": "software.esp32",
+          "formats": ["cpp"]
+        },
+        {
+          "type": "stm32_code",
+          "generator": "software.stm32",
+          "formats": ["c"]
+        },
+        {
+          "type": "python_code",
+          "generator": "software.python",
+          "formats": ["py"]
+        },
+        {
+          "type": "ros_package",
+          "generator": "software.ros",
+          "formats": ["zip"]
+        },
+        {
+          "type": "api_configuration",
+          "generator": "software.api",
+          "formats": ["json"]
+        },
+        {
+          "type": "device_configuration",
+          "generator": "software.device",
+          "formats": ["json"]
+        }
+      ]
+    },
+    {
+      "category": "ai",
+      "items": [
+        {
+          "type": "component_recommendation",
+          "generator": "ai.component",
+          "formats": ["json"]
+        },
+        {
+          "type": "robot_architecture",
+          "generator": "ai.architecture",
+          "formats": ["json"]
+        },
+        {
+          "type": "cost_optimization",
+          "generator": "ai.cost",
+          "formats": ["json"]
+        },
+        {
+          "type": "power_optimization",
+          "generator": "ai.power",
+          "formats": ["json"]
+        },
+        {
+          "type": "design_review",
+          "generator": "ai.review",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "compatibility_report",
+          "generator": "ai.compatibility",
+          "formats": ["pdf"]
+        }
+      ]
+    },
+    {
+      "category": "simulation",
+      "items": [
+        {
+          "type": "simulation_scene",
+          "generator": "simulation.scene",
+          "formats": ["json"]
+        },
+        {
+          "type": "motion_trajectory",
+          "generator": "simulation.trajectory",
+          "formats": ["csv"]
+        },
+        {
+          "type": "collision_report",
+          "generator": "simulation.collision",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "reachability_report",
+          "generator": "simulation.reachability",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "digital_twin_configuration",
+          "generator": "simulation.digitaltwin",
+          "formats": ["json"]
+        }
+      ]
+    },
+    {
+      "category": "manufacturing",
+      "items": [
+        {
+          "type": "manufacturing_package",
+          "generator": "manufacturing.package",
+          "formats": ["zip"]
+        },
+        {
+          "type": "cnc_program",
+          "generator": "manufacturing.cnc",
+          "formats": ["nc"]
+        },
+        {
+          "type": "laser_cut_file",
+          "generator": "manufacturing.laser",
+          "formats": ["dxf"]
+        },
+        {
+          "type": "assembly_manual",
+          "generator": "manufacturing.manual",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "quality_checklist",
+          "generator": "manufacturing.quality",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "test_procedure",
+          "generator": "manufacturing.test",
+          "formats": ["pdf"]
+        }
+      ]
+    },
+    {
+      "category": "deployment",
+      "items": [
+        {
+          "type": "deployment_package",
+          "generator": "deployment.package",
+          "formats": ["zip"]
+        },
+        {
+          "type": "firmware_bundle",
+          "generator": "deployment.firmware",
+          "formats": ["zip"]
+        },
+        {
+          "type": "iot_configuration",
+          "generator": "deployment.iot",
+          "formats": ["json"]
+        },
+        {
+          "type": "robot_calibration",
+          "generator": "deployment.calibration",
+          "formats": ["json"]
+        },
+        {
+          "type": "runtime_configuration",
+          "generator": "deployment.runtime",
+          "formats": ["json"]
+        }
+      ]
+    },
+    {
+      "category": "operations",
+      "items": [
+        {
+          "type": "telemetry_log",
+          "generator": "operations.telemetry",
+          "formats": ["csv"]
+        },
+        {
+          "type": "maintenance_schedule",
+          "generator": "operations.maintenance",
+          "formats": ["json"]
+        },
+        {
+          "type": "battery_report",
+          "generator": "operations.battery",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "error_log",
+          "generator": "operations.error",
+          "formats": ["json"]
+        },
+        {
+          "type": "performance_report",
+          "generator": "operations.performance",
+          "formats": ["pdf"]
+        }
+      ]
+    },
+    {
+      "category": "documentation",
+      "items": [
+        {
+          "type": "technical_manual",
+          "generator": "documentation.technical",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "user_manual",
+          "generator": "documentation.user",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "service_manual",
+          "generator": "documentation.service",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "maintenance_manual",
+          "generator": "documentation.maintenance",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "api_documentation",
+          "generator": "documentation.api",
+          "formats": ["html", "pdf"]
+        }
+      ]
+    },
+    {
+      "category": "business",
+      "items": [
+        {
+          "type": "cost_estimation",
+          "generator": "business.cost",
+          "formats": ["xlsx"]
+        },
+        {
+          "type": "quotation",
+          "generator": "business.quotation",
+          "formats": ["pdf"]
+        },
+        {
+          "type": "procurement_list",
+          "generator": "business.procurement",
+          "formats": ["xlsx"]
+        },
+        {
+          "type": "supplier_list",
+          "generator": "business.suppliers",
+          "formats": ["json"]
+        },
+        {
+          "type": "project_schedule",
+          "generator": "business.schedule",
+          "formats": ["json"]
+        }
+      ]
+    }
+  ]
+}
